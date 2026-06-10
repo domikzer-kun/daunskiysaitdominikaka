@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технологии | Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-code"></i> Галерея технологий</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="gallery.html" class="active">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item"><i class="fas fa-image"></i> Технологий: <span id="image-counter">0</span></span>
+                <span class="stat-item"><i class="fas fa-heart"></i> Всего лайков: <span id="total-likes">0</span></span>
+            </div>
+            <div class="view-controls">
+                <button id="grid-view" class="view-btn active"><i class="fas fa-th"></i> Сетка</button>
+                <button id="list-view" class="view-btn"><i class="fas fa-list"></i> Список</button>
+            </div>
+        </div>
+
+        <div class="filters">
+            <h3><i class="fas fa-filter"></i> Категории:</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="lang">Языки</button>
+                <button class="filter-btn" data-filter="tools">Инструменты</button>
+                <button class="filter-btn" data-filter="tech">Технологии</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="image-gallery"></div>
+
+        <aside class="gallery-info">
+            <h3><i class="fas fa-lightbulb"></i> Интересный факт</h3>
+            <p>Первый в мире программист — Ада Лавлейс — написала алгоритм для вычислительной машины в 1843 году, за 100 лет до появления первых компьютеров!</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© Железкина Доминика, 2026 | Технологии и программирование</p>
+        <p class="js-status">JavaScript загружен и работает!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

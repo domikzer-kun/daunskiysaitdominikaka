@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технологии | Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-address-card"></i> Контакты</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contacts-main">
+        <div class="contacts-flex">
+            <div class="info-card">
+                <div class="card-photo">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h2>Железкина Доминика</h2>
+                <p class="specialization">Веб-разработчик, студент</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:domenika@example.com">domenika@example.com</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, Россия</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="#" aria-label="VK"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <h2>Напишите мне</h2>
+                <div class="form-group">
+                    <label for="name">Имя <span class="required-star">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email <span class="required-star">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="example@domain.com">
+                </div>
+                <div class="form-group">
+                    <label for="topic">Тема сообщения</label>
+                    <select id="topic" name="topic">
+                        <option value="question">Вопрос по IT</option>
+                        <option value="cooperation">Сотрудничество</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение <span class="required-star">*</span></label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Ваше сообщение..."></textarea>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">Я согласен на обработку персональных данных <span class="required-star">*</span></label>
+                </div>
+                <button type="submit" class="submit-btn">Отправить <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+
+        <div class="extra-block">
+            <h3><i class="fas fa-clock"></i> График ответов на вопросы</h3>
+            <ul class="schedule">
+                <li>Пн–Пт: 10:00 – 19:00 (по МСК)</li>
+                <li>Сб: 12:00 – 16:00</li>
+                <li>Вс: выходной</li>
+            </ul>
+            <h3><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h3>
+            <div class="faq-item">
+                <p><strong>С чего начать изучение программирования?</strong> – Начните с Python или HTML/CSS. Это самые дружелюбные языки для новичков.</p>
+                <p><strong>Можно ли работать в IT без высшего образования?</strong> – Да! Главное — портфолио и практические навыки.</p>
+                <p><strong>Сколько времени нужно, чтобы найти первую работу?</strong> – От 6 до 18 месяцев регулярных занятий.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© Железкина Доминика, 2026 | По всем вопросам: <i class="fas fa-envelope"></i> domenika@example.com</p>
+    </footer>
+</body>
+</html>
